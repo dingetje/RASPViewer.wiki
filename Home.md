@@ -9,14 +9,10 @@ Other improvements/additions/modifications are (in random order):
 * removed the **Archive** feature (hosted disk space is too expensive)
 * removed the SkewT/XBL plot feature (too complex to setup on a VPS, seems to be broken on the UK site as well)
 * Added Dutch, Belgium and (reduced) German airspaces
-* Added Dutch and German airports only waypoints (TODO: Belgium, sorry guys...)
+* Added Dutch, Belgium and German waypoints, airports only too avoid clutter
 * Added stylesheets
 * Added Next and Previous Day buttons
 * Renamed from RASPtableGM to RASPViewer
 * Added [https://stamen.com/work/maps-stamen-com/](https://stamen.com/work/maps-stamen-com/) "toner" and "terrain" overlays
 * Added a self hosted Open Street Map overlay
-
-## TODO
-* Add Belgium waypoints
-* GUI improvements for mobile devices
-
+* GUI improvements for mobile devices (side-barv2 added)

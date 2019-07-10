@@ -15,4 +15,4 @@ Other improvements/additions/modifications are (in random order):
 * Renamed from RASPtableGM to RASPViewer
 * Added [https://stamen.com/work/maps-stamen-com/](https://stamen.com/work/maps-stamen-com/) "toner" and "terrain" overlays
 * Added a self hosted Open Street Map overlay
-* GUI improvements for mobile devices (side-barv2 added)
+* GUI improvements for mobile devices ([side-barv2](https://github.com/Turbo87/sidebar-v2) added)

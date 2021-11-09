@@ -7,8 +7,8 @@ This viewer has been rewritten to use the [Leaflet API](https://github.com/Leafl
 Other improvements/additions/modifications are (in random order):
 * An **Animation** button to fast forward the **Time** parameter, resulting in 'animated' overlays
 * removed the **Archive** feature (hosted disk space is too expensive)
-* removed the SkewT/XBL plot feature (too complex to setup on a VPS, seems to be broken on the UK site as well)
-* Added Dutch, Belgium and (reduced) German airspaces
+* the XBL plot feature is implemented for the 1K model only, great plot for wave detection!
+* Airspace layer is now courtesy of [https://www.openaip.net/](https://www.openaip.net/)
 * Added Dutch, Belgium and German waypoints, airports only (to avoid clutter)
 * Added stylesheets
 * Added Next and Previous Day buttons
@@ -16,3 +16,4 @@ Other improvements/additions/modifications are (in random order):
 * Added [https://stamen.com/work/maps-stamen-com/](https://stamen.com/work/maps-stamen-com/) "toner" and "terrain" overlays
 * Added a self hosted Open Street Map overlay
 * GUI improvements for mobile devices ([side-barv2](https://github.com/Turbo87/sidebar-v2) added)
+* Added a IGC viewer, see [https://alistairmgreen.github.io/jsigc/](https://alistairmgreen.github.io/jsigc/)

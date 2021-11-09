@@ -16,4 +16,4 @@ Other improvements/additions/modifications are (in random order):
 * Added [https://stamen.com/work/maps-stamen-com/](https://stamen.com/work/maps-stamen-com/) "toner" and "terrain" overlays
 * Added a self hosted Open Street Map overlay
 * GUI improvements for mobile devices ([side-barv2](https://github.com/Turbo87/sidebar-v2) added)
-* Added a IGC viewer, see [https://alistairmgreen.github.io/jsigc/](https://alistairmgreen.github.io/jsigc/)
+* Added IGC viewer, see [https://alistairmgreen.github.io/jsigc/](https://alistairmgreen.github.io/jsigc/)

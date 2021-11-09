@@ -1,6 +1,6 @@
 # Welcome to the RASPViewer wiki!
 
-RASPViewer is derived from the work by the late [Paul Scorer](https://www.theguardian.com/science/2018/dec/16/paul-scorer-obituary), still in production at [http://www.rasp-uk.uk/](http://www.rasp-uk.uk/).
+RASPViewer is derived from the work by the late [Paul Scorer](https://www.theguardian.com/science/2018/dec/16/paul-scorer-obituary), still in production at [https://rasp.stratus.org.uk/](https://rasp.stratus.org.uk/).
 
 This viewer has been rewritten to use the [Leaflet API](https://github.com/Leaflet/Leaflet) to replace the Google Maps API (too costly for a popular site due to Google's changed business model for their Maps API).
 
